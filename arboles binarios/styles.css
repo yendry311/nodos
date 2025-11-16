@@ -1,0 +1,26 @@
+:root{
+  --bg: #f7f9fc;
+  --panel: #ffffff;
+  --accent: #2b7cff;
+  --danger: #e04b4b;
+  --ok: #28a745;
+}
+*{box-sizing:border-box;font-family:Segoe UI, Roboto, Arial, sans-serif}
+body{background:var(--bg);margin:0;padding:20px}
+.container{max-width:1000px;margin:0 auto;background:var(--panel);padding:16px;border-radius:8px;box-shadow:0 6px 20px rgba(30,40,50,0.06)}
+h1{margin:0 0 12px}
+.controls{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+input[type=number]{padding:8px;border-radius:6px;border:1px solid #ddd;width:160px}
+button{padding:8px 12px;border-radius:6px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+button#deleteBtn{background:#ff8a8a}
+button#searchBtn{background:#ffd166;color:#000}
+button#clearBtn{background:#6c757d}
+.status{margin-bottom:8px;color:#333}
+.visual{background:#f0f6ff;padding:12px;border-radius:6px;border:1px solid #e6eefc}
+svg{width:100%;height:500px}
+.node text{font-size:12px;text-anchor:middle;dominant-baseline:middle;pointer-events:none}
+.node circle{fill:#fff;stroke:#2b7cff;stroke-width:2}
+.node.found circle{fill:#ffd166}
+.edge{stroke:#cfe3ff;stroke-width:2}
+.traversals{margin-top:12px}
+footer{margin-top:12px;color:#666}
